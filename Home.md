@@ -10,6 +10,10 @@ Please adjust your providers properties file accordingly.
 
 We might adjust this behaviour and the documentation in the future to match our production setup.
 
+#### Update 07-20-2020 - CommonName hast to match the certificates CN attribute exactly.
+In order for the provider to be authenticated properly, the commonName property has to match the client certificates CN attribute.
+
+
 ### SST-06c
 There is an error in the test-specification regarding the testcase SST-06c.
 The document wrongfully states that the issueCode for paC-unknownBillingDetails is 11002 instead of 11102.
