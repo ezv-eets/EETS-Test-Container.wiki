@@ -11,7 +11,9 @@ Please adjust your providers properties file accordingly.
 We might adjust this behaviour and the documentation in the future to match our production setup.
 
 #### Update 07-20-2020 - CommonName hast to match the certificates CN attribute exactly.
-In order for the provider to be authenticated properly, the commonName property has to match the client certificates CN attribute.
+This issue has been fixed in version [200](https://github.com/ezv-eets/EETS-Test-Container/releases/tag/200). Instead of the full client certificate DN we are now passing the CN's value only.
+In order for the provider to be authenticated properly, the `commonName` property has to match the client certificates CN attribute exactly.
+Please update your `provider.properties` file accordingly.
 
 
 ### SST-06c
